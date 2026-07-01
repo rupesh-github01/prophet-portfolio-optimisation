@@ -32,9 +32,7 @@ This project provides an automated, data-driven approach to portfolio management
 > [!NOTE]  
 > This repository is for illustrative, educational, and research purposes only. It is **not** financial advice.
 
-* **Live Application**: This project is hosted on a Hostinger VPS, runs every morning at 9am UTC and is accessible at [portfolio-optimisation.com](https://portfolio-optimisation.com)
-* **Presentation Slides**: Accompanied by interactive slides [here](https://gamma.app/docs/Prophet-Forecasting-for-Portfolio-Optimisation-7qsgynwy1h5x3it).
-
+* **Live Application**: This project is hosted on a VPS
 ---
 
 ## ⚙️ Architecture & Pipeline Workflow
